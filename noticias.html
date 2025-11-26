@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notícias Ambientais - LexVerde</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header e Navegação -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-leaf"></i>
+                    <span>LexVerde</span>
+                </div>
+                <div class="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="legislacao.html">Legislação</a></li>
+                        <li><a href="cidadania.html">Cidadania</a></li>
+                        <li><a href="tecnologia.html">Tecnologia</a></li>
+                        <li><a href="sustentabilidade.html">Sustentabilidade</a></li>
+                        <li><a href="aplicacao.html">Aplicação</a></li>
+                        <li><a href="noticias.html">Notícias</a></li>
+                        <li><a href="sobre.html">Sobre</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero noticias-hero">
+        <div class="hero-content">
+            <h1>Notícias Ambientais</h1>
+            <p>Fique atualizado com as principais notícias, dados e pesquisas sobre meio ambiente no Brasil e no mundo</p>
+        </div>
+    </section>
+
+    <!-- Destaques -->
+    <section id="destaques" class="noticias-destaques">
+        <div class="container">
+            <div class="section-title">
+                <h2>Destaques da Semana</h2>
+                <p>As principais notícias ambientais em destaque</p>
+            </div>
+            <div class="destaques-grid">
+                <div class="destaque-principal">
+                    <div class="destaque-imagem">
+                        <img src="https://forbes.com.br/wp-content/uploads/2021/04/agro-floresta-amazonia-bioeconomia-8abr21-Agencia-Brasil.jpg" alt="Destaque Principal">
+                        <span class="destaque-badge">Em Destaque</span>
+                    </div>
+                    <div class="destaque-conteudo">
+                        <span class="destaque-data">10 de Novembro de 2025</span>
+                        <h3>Operação Amazônia Sustentável: Brasil anuncia maior programa de bioeconomia da história</h3>
+                        <p>O governo federal, em parceria com estados da Amazônia Legal, lançou um pacote de R$ 15 bilhões para fomentar cadeias produtivas sustentáveis, como o manejo de açaí, castanhas e pirarucu, e o desenvolvimento de bioprodutos a partir da biodiversidade. A meta é gerar 500 mil empregos verdes até 2030.</p>
+                        <div class="destaque-tags">
+                            <span class="tag">Bioeconomia</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="destaques-secundarios">
+                    <div class="destaque-secundario">
+                        <div class="secundario-imagem">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSql5PIHmWpG381bgcUKCoaP0T3ar5sJZzQcg&s" alt="Notícia 2">
+                        </div>
+                        <div class="secundario-conteudo">
+                            <span class="secundario-data">17 de Novembro de 2025</span>
+                            <h4>Seca histórica no Pantanal provoca incêndios de proporções catastróficas em novembro</h4>
+                            <span class="secundario-tag">Mudanças Climáticas</span>
+                        </div>
+                    </div>
+                    
+                    <div class="destaque-secundario">
+                        <div class="secundario-imagem">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ70VR3k0IA5aS40pfWk1dRPjNtOQDcyB8QVw&s" alt="Notícia 3">
+                        </div>
+                        <div class="secundario-conteudo">
+                            <span class="secundario-data">19 de Novembro de 2025</span>
+                            <h4>Estudo inédito revela que Brasil já tem 30% de sua matriz energética baseada em fontes solar e eólica</h4>
+                            <span class="secundario-tag">Energia Renovável</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Notícias do Brasil -->
+    <section id="brasil" class="noticias-brasil">
+        <div class="container">
+            <div class="section-title">
+                <h2>Notícias do Brasil</h2>
+                <p>Atualidades ambientais nacionais</p>
+            </div>
+            <div class="noticias-grid">
+                <!-- Notícia 1 -->
+                <div class="noticia-card" data-categoria="politica">
+                    <div class="noticia-imagem">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi8jTsVW0uDhQh-FMz4THhhbWpWipDejcxlA&s" alt="Notícia Brasil 1">
+                    </div>
+                    <div class="noticia-conteudo">
+                        <div class="noticia-meta">
+                            <span class="noticia-data">05 de Novembro de 2025</span>
+                            <span class="noticia-fonte">Política Ambiental</span>
+                        </div>
+                        <h3>Projeto de lei propõe a criação do "ICMS Ecológico" nacional para municípios que conservam florestas</h3>
+                    </div>
+                </div>
+
+                <!-- Notícia 2 -->
+                <div class="noticia-card" data-categoria="biodiversidade">
+                    <div class="noticia-imagem">
+                        <img src="https://media-agro.estadao.com.br/uploads/2025/08/FOTO-BIOPLASTICO-LARANJA-3.jpg" alt="Notícia Brasil 2">
+                    </div>
+                    <div class="noticia-conteudo">
+                        <div class="noticia-meta">
+                            <span class="noticia-data">12 de Novembro de 2025</span>
+                            <span class="noticia-fonte">Inovação Verde</span>
+                        </div>
+                        <h3>Pesquisadores brasileiros desenvolvem bioplástico a partir de resíduos da casca de maracujá</h3>
+                    </div>
+                </div>
+
+                <!-- Notícia 3 -->
+                <div class="noticia-card" data-categoria="denuncia">
+                    <div class="noticia-imagem">
+                        <img src="https://www.gov.br/povosindigenas/pt-br/assuntos/noticias/2025/09/acao-conjunta-fiscaliza-uso-irregular-de-agrotoxicos-em-territorios-indigenas-no-sul-do-ms/acao-conjunta-fiscaliza-uso-irregular-de-agrotoxicos-em-territorios-indigenas-no-sul-do-ms" alt="Notícia Brasil 3">
+                    </div>
+                    <div class="noticia-conteudo">
+                        <div class="noticia-meta">
+                            <span class="noticia-data">19 de Novembro de 2025</span>
+                            <span class="noticia-fonte">Crime Ambiental</span>
+                        </div>
+                        <h3>MPF abre investigação sobre contaminação por agrotóxicos em reservas indígenas no Mato Grosso do Sul</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!--
+    
+    <section id="mundo" class="noticias-mundo">
+        <div class="container">
+            <div class="section-title">
+                <h2>Notícias Internacionais</h2>
+                <p>What's happening around the world</p>
+            </div>
+            <div class="noticias-grid">
+                
+                <div class="noticia-card" data-categoria="clima">
+                    <div class="noticia-imagem">
+                        <img src="https://images.unsplash.com/photo-1569163139394-de44cb54d53f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Notícia Mundo 1">
+                    </div>
+                    <div class="noticia-conteudo">
+                        <div class="noticia-meta">
+                            <span class="noticia-data">08 DEZ 2023</span>
+                            <span class="noticia-fonte">UNEP</span>
+                        </div>
+                        <h3>UN Report: Global temperatures to rise 2.8°C by 2100</h3>
+                        <p>New climate models show urgent need for accelerated action on emissions reduction.</p>
+                        <div class="noticia-acoes">
+                            <button class="btn-noticia">Read More</button>
+                            <div class="noticia-stats">
+                                <span><i class="far fa-eye"></i> 5.1k</span>
+                                <span><i class="far fa-share-square"></i> 412</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="noticia-card" data-categoria="tecnologia">
+                    <div class="noticia-imagem">
+                        <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Notícia Mundo 2">
+                    </div>
+                    <div class="noticia-conteudo">
+                        <div class="noticia-meta">
+                            <span class="noticia-data">07 DEZ 2023</span>
+                            <span class="noticia-fonte">IPCC</span>
+                        </div>
+                        <h3>Breakthrough in carbon capture technology</h3>
+                        <p>New method achieves 90% efficiency in capturing CO2 from industrial emissions.</p>
+                        <div class="noticia-acoes">
+                            <button class="btn-noticia">Read More</button>
+                            <div class="noticia-stats">
+                                <span><i class="far fa-eye"></i> 3.7k</span>
+                                <span><i class="far fa-share-square"></i> 298</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+               
+                <div class="noticia-card" data-categoria="biodiversidade">
+                    <div class="noticia-imagem">
+                        <img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Notícia Mundo 3">
+                    </div>
+                    <div class="noticia-conteudo">
+                        <div class="noticia-meta">
+                            <span class="noticia-data">06 DEZ 2023</span>
+                            <span class="noticia-fonte">WWF</span>
+                        </div>
+                        <h3>Global wildlife populations decline by 69% since 1970</h3>
+                        <p>Living Planet Report reveals alarming trends in biodiversity loss worldwide.</p>
+                        <div class="noticia-acoes">
+                            <button class="btn-noticia">Read More</button>
+                            <div class="noticia-stats">
+                                <span><i class="far fa-eye"></i> 4.3k</span>
+                                <span><i class="far fa-share-square"></i> 367</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+-->
+
+    <!-- Dados Estatísticos
+    <section id="dados" class="noticias-dados">
+        <div class="container">
+            <div class="section-title">
+                <h2>Dados e Estatísticas</h2>
+                <p>Números que contam a história do meio ambiente</p>
+            </div>
+            <div class="dados-grid">
+                <div class="dado-card">
+                    <div class="dado-icon">
+                        <i class="fas fa-tree"></i>
+                    </div>
+                    <div class="dado-content">
+                        <h3>Desmatamento na Amazônia</h3>
+                        <div class="dado-numero">8.590 km²</div>
+                        <p>Área desmatada em 2023 (Jan-Nov)</p>
+                        <div class="dado-variacao positiva">
+                            <i class="fas fa-arrow-down"></i>
+                            <span>52% redução vs 2022</span>
+                        </div>
+                        <a href="https://mapbiomas.org" target="_blank" class="dado-fonte">Fonte: MapBiomas</a>
+                    </div>
+                </div>
+
+                <div class="dado-card">
+                    <div class="dado-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <div class="dado-content">
+                        <h3>Focos de Queimadas</h3>
+                        <div class="dado-numero">124.567</div>
+                        <p>Focos detectados em 2023</p>
+                        <div class="dado-variacao negativa">
+                            <i class="fas fa-arrow-up"></i>
+                            <span>18% aumento vs 2022</span>
+                        </div>
+                        <a href="http://www.inpe.br" target="_blank" class="dado-fonte">Fonte: INPE</a>
+                    </div>
+                </div>
+
+                <div class="dado-card">
+                    <div class="dado-icon">
+                        <i class="fas fa-solar-panel"></i>
+                    </div>
+                    <div class="dado-content">
+                        <h3>Energia Solar</h3>
+                        <div class="dado-numero">32.4 GW</div>
+                        <p>Capacidade instalada no Brasil</p>
+                        <div class="dado-variacao positiva">
+                            <i class="fas fa-arrow-up"></i>
+                            <span>40% crescimento anual</span>
+                        </div>
+                        <a href="https://www.gov.br/ana" target="_blank" class="dado-fonte">Fonte: ANA</a>
+                    </div>
+                </div>
+
+                <div class="dado-card">
+                    <div class="dado-icon">
+                        <i class="fas fa-recycle"></i>
+                    </div>
+                    <div class="dado-content">
+                        <h3>Reciclagem no Brasil</h3>
+                        <div class="dado-numero">4,2%</div>
+                        <p>Taxa de reciclagem de resíduos sólidos</p>
+                        <div class="dado-variacao negativa">
+                            <i class="fas fa-minus"></i>
+                            <span>Meta ODS: 20% até 2030</span>
+                        </div>
+                        <a href="https://www.wwf.org.br" target="_blank" class="dado-fonte">Fonte: WWF Brasil</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+     -->
+
+    <!-- Fontes Confiáveis -->
+    <section id="fontes" class="noticias-fontes">
+        <div class="container">
+            <div class="section-title">
+                <h2>Fontes Confiáveis</h2>
+                <p>Organizações e veículos especializados em meio ambiente</p>
+            </div>
+            <div class="fontes-grid">
+                <!-- Organizações Internacionais -->
+                <div class="fonte-categoria">
+                    <h3>Organizações Internacionais</h3>
+                    <div class="fonte-lista">
+                        <a href="https://www.unep.org" target="_blank" class="fonte-item">
+                            <i class="fas fa-globe-americas"></i>
+                            <span>UN Environment Programme</span>
+                        </a>
+                        <a href="https://www.ipcc.ch" target="_blank" class="fonte-item">
+                            <i class="fas fa-chart-line"></i>
+                            <span>IPCC - Painel do Clima</span>
+                        </a>
+                        <a href="https://www.wwf.org.br" target="_blank" class="fonte-item">
+                            <i class="fas fa-paw"></i>
+                            <span>WWF Brasil</span>
+                        </a>
+                        <a href="https://www.greenpeace.org/brasil" target="_blank" class="fonte-item">
+                            <i class="fas fa-hand-holding-heart"></i>
+                            <span>Greenpeace Brasil</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Órgãos Governamentais -->
+                <div class="fonte-categoria">
+                    <h3>Órgãos Governamentais</h3>
+                    <div class="fonte-lista">
+                        <a href="https://www.gov.br/mma" target="_blank" class="fonte-item">
+                            <i class="fas fa-landmark"></i>
+                            <span>Ministério do Meio Ambiente</span>
+                        </a>
+                        <a href="https://www.gov.br/ibama" target="_blank" class="fonte-item">
+                            <i class="fas fa-tree"></i>
+                            <span>IBAMA</span>
+                        </a>
+                        <a href="https://www.gov.br/icmbio" target="_blank" class="fonte-item">
+                            <i class="fas fa-mountain"></i>
+                            <span>ICMBio</span>
+                        </a>
+                        <a href="https://www.gov.br/ana" target="_blank" class="fonte-item">
+                            <i class="fas fa-tint"></i>
+                            <span>Agência Nacional de Águas</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Institutos de Pesquisa -->
+                <div class="fonte-categoria">
+                    <h3>Institutos de Pesquisa</h3>
+                    <div class="fonte-lista">
+                        <a href="http://www.inpe.br" target="_blank" class="fonte-item">
+                            <i class="fas fa-satellite"></i>
+                            <span>INPE - Instituto Nacional de Pesquisas Espaciais</span>
+                        </a>
+                        <a href="https://mapbiomas.org" target="_blank" class="fonte-item">
+                            <i class="fas fa-map"></i>
+                            <span>MapBiomas</span>
+                        </a>
+                        <a href="https://www.embrapa.br" target="_blank" class="fonte-item">
+                            <i class="fas fa-seedling"></i>
+                            <span>Embrapa</span>
+                        </a>
+                        <a href="https://www.ipea.gov.br" target="_blank" class="fonte-item">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>IPEA - Instituto de Pesquisa</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Veículos Jornalísticos -->
+                <div class="fonte-categoria">
+                    <h3>Jornalismo Especializado</h3>
+                    <div class="fonte-lista">
+                        <a href="https://oeco.org.br" target="_blank" class="fonte-item">
+                            <i class="fas fa-newspaper"></i>
+                            <span>O Eco</span>
+                        </a>
+                        <a href="https://www.nationalgeographicbrasil.com" target="_blank" class="fonte-item">
+                            <i class="fas fa-camera"></i>
+                            <span>National Geographic Brasil</span>
+                        </a>
+                        <a href="https://ambientes.ambientebrasil.com.br" target="_blank" class="fonte-item">
+                            <i class="fas fa-leaf"></i>
+                            <span>Ambiente Brasil</span>
+                        </a>
+                        <a href="https://www.ecodebate.com.br" target="_blank" class="fonte-item">
+                            <i class="fas fa-comments"></i>
+                            <span>EcoDebate</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="noticias-newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-texto">
+                    <h3>Fique por Dentro</h3>
+                    <p>Receba as principais notícias ambientais diretamente no seu email</p>
+                </div>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Seu melhor email">
+                    <button class="btn-newsletter">Inscrever-se</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>LexVerde</h3>
+                    <p>Plataforma educativa sobre legislação ambiental, desenvolvimento sustentável e cidadania consciente.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Links Rápidos</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="legislacao.html">Legislação Ambiental</a></li>
+                        <li><a href="cidadania.html">Cidadania</a></li>
+                        <li><a href="tecnologia.html">Tecnologia</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Recursos</h3>
+                    <ul>
+                        <li><a href="sustentabilidade.html">Sustentabilidade</a></li>
+                        <li><a href="aplicacao.html">Aplicação Prática</a></li>
+                        <li><a href="noticias.html">Notícias</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contato</h3>
+                    <ul>
+                        <li><i class="fa-brands fa-instagram"></i> @etecdepsalimsedeh</li>
+                        <li><i class="fas fa-phone"></i> (19) 3571-4898</li>
+                        <li><i class="fas fa-map-marker-alt"></i> São Paulo, Brasil</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 LexVerde. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="noticias.js"></script>
+</body>
+</html>

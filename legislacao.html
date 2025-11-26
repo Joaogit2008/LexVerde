@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legislação Ambiental - LexVerde</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body class="legislacao-page">
+    <!-- Header e Navegação -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-leaf"></i>
+                    <span>LexVerde</span>
+                </div>
+                <div class="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="legislacao.html">Legislação</a></li>
+                        <li><a href="cidadania.html">Cidadania</a></li>
+                        <li><a href="tecnologia.html">Tecnologia</a></li>
+                        <li><a href="sustentabilidade.html">Sustentabilidade</a></li>
+                        <li><a href="aplicacao.html">Aplicação</a></li>
+                        <li><a href="noticias.html">Notícias</a></li>
+                        <li><a href="sobre.html">Sobre</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero legislacao-hero">
+        <div class="container">
+            <div>
+                <h1>Legislação Ambiental</h1>
+                <p>Conheça toda a base legal que protege nosso meio ambiente - das leis federais às estaduais</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leis Nacionais -->
+    <section id="nacionais" class="leis-nacionais section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>Leis Nacionais</h2>
+                <p>Legislação federal brasileira sobre meio ambiente</p>
+            </div>
+
+            <!-- Filtros -->
+            <div class="filtros">
+                <button class="filtro-btn active" data-categoria="todas">Todas</button>
+                <button class="filtro-btn" data-categoria="constituicao">Constituição</button>
+                <button class="filtro-btn" data-categoria="leis">Leis Ordinárias</button>
+                <button class="filtro-btn" data-categoria="decretos">Decretos</button>
+                <button class="filtro-btn" data-categoria="pecs">PECs</button>
+            </div>
+
+            <!-- Grid de Leis -->
+            <div class="leis-grid" id="leisNacionaisGrid">
+                <!-- JavaScript vai preencher aqui -->
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Linha do Tempo -->
+    <section id="timeline" class="linha-tempo section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>Linha do Tempo</h2>
+                <p>Evolução da legislação ambiental brasileira</p>
+            </div>
+            
+            <div class="timeline-container">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">1965</div>
+                        <h3 class="timeline-title">Primeiro Código Florestal</h3>
+                        <p class="timeline-description">Lei nº 4.771/65 estabelece as primeiras regras para proteção florestal no Brasil.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">1981</div>
+                        <h3 class="timeline-title">Política Nacional do Meio Ambiente</h3>
+                        <p class="timeline-description">Lei nº 6.938/81 cria o SISNAMA e estabelece instrumentos de gestão ambiental.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">1988</div>
+                        <h3 class="timeline-title">Constituição Federal - Art. 225</h3>
+                        <p class="timeline-description">Eleva a proteção ambiental à categoria de direito fundamental.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">1998</div>
+                        <h3 class="timeline-title">Lei de Crimes Ambientais</h3>
+                        <p class="timeline-description">Lei nº 9.605/98 tipifica crimes e infrações administrativas ambientais.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">2012</div>
+                        <h3 class="timeline-title">Novo Código Florestal</h3>
+                        <p class="timeline-description">Lei nº 12.651/12 atualiza regras sobre APP e Reserva Legal.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fundamentos -->
+    <section id="fundamentos" class="fundamentos section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>Fundamentos da Legislação</h2>
+                <p>Princípios e bases constitucionais do direito ambiental</p>
+            </div>
+            
+            <div class="fundamentos-content">
+                <div class="fundamento-card">
+                    <i class="fas fa-book fundamento-icon"></i>
+                    <h3>Princípios Constitucionais</h3>
+                    <p>Base legal estabelecida no Artigo 225 da Constituição Federal que garante o direito ao meio ambiente ecologicamente equilibrado.</p>
+                    <div class="fundamento-links">
+                        <a href="#" class="fundamento-link">
+                            <i class="fas fa-arrow-right"></i>
+                            Art. 225 CF/88 - Texto Completo
+                        </a>
+                        <a href="#" class="fundamento-link">
+                            <i class="fas fa-arrow-right"></i>
+                            Jurisprudência do STF
+                        </a>
+                        <a href="#" class="fundamento-link">
+                            <i class="fas fa-arrow-right"></i>
+                            Comentários Doutrinários
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="fundamento-card">
+                    <i class="fas fa-balance-scale fundamento-icon"></i>
+                    <h3>Instrumentos de Gestão</h3>
+                    <p>Conjunto de ferramentas e mecanismos previstos na PNMA para implementação da política ambiental.</p>
+                    <div class="fundamento-links">
+                        <a href="#" class="fundamento-link">
+                            <i class="fas fa-arrow-right"></i>
+                            Licenciamento Ambiental
+                        </a>
+                        <a href="#" class="fundamento-link">
+                            <i class="fas fa-arrow-right"></i>
+                            Zoneamento Ecológico
+                        </a>
+                        <a href="#" class="fundamento-link">
+                            <i class="fas fa-arrow-right"></i>
+                            Avaliação de Impacto Ambiental
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="fundamento-card">
+                    <i class="fas fa-gavel fundamento-icon"></i>
+                    <h3>Sistema de Competências</h3>
+                    <p>Distribuição de atribuições entre União, Estados e Municípios conforme Lei Complementar 140/2011.</p>
+                    <div class="fundamento-links">
+                        <a href="#" class="fundamento-link">
+                            <i class="fas fa-arrow-right"></i>
+                            LC 140/2011 - Texto Integral
+                        </a>
+                        <a href="#" class="fundamento-link">
+                            <i class="fas fa-arrow-right"></i>
+                            Guia de Atuação Conjunta
+                        </a>
+                        <a href="#" class="fundamento-link">
+                            <i class="fas fa-arrow-right"></i>
+                            Casos Práticos
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Unidades de Conservação -->
+    <section id="unidades" class="unidades-conservacao section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>Unidades de Conservação</h2>
+                <p>Sistema Nacional de Unidades de Conservação - SNUC</p>
+            </div>
+            
+            <div class="mapa-container">
+                <div id="mapaUC"></div>
+            </div>
+            
+            <div class="uc-info-grid">
+                <div class="uc-info-card">
+                    <h3><i class="fas fa-tree"></i> Parque Nacional da Tijuca</h3>
+                    <p><strong>Localização:</strong> Rio de Janeiro, RJ</p>
+                    <p><strong>Categoria:</strong> Proteção Integral</p>
+                    <p><strong>Área:</strong> 39.51 km²</p>
+                    <a href="https://parquenacionaldatijuca.rio/" target="_blank" class="uc-link">
+                        Visitar Site Oficial <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+                
+                <div class="uc-info-card">
+                    <h3><i class="fas fa-mountain"></i> Parque Nacional do Iguaçu</h3>
+                    <p><strong>Localização:</strong> Foz do Iguaçu, PR</p>
+                    <p><strong>Categoria:</strong> Proteção Integral</p>
+                    <p><strong>Área:</strong> 185.000 ha</p>
+                    <a href="https://www.icmbio.gov.br/parnaiguacu/" target="_blank" class="uc-link">
+                        Visitar Site Oficial <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+                
+                <div class="uc-info-card">
+                    <h3><i class="fas fa-water"></i> APA Costa dos Corais</h3>
+                    <p><strong>Localização:</strong> PE/AL</p>
+                    <p><strong>Categoria:</strong> Uso Sustentável</p>
+                    <p><strong>Área:</strong> 413.000 ha</p>
+                    <a href="https://www.icmbio.gov.br/apacostadoscorais/" target="_blank" class="uc-link">
+                        Visitar Site Oficial <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>LexVerde</h3>
+                    <p>Plataforma educativa sobre legislação ambiental, desenvolvimento sustentável e cidadania consciente.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Links Rápidos</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="legislacao.html">Legislação Ambiental</a></li>
+                        <li><a href="cidadania.html">Cidadania</a></li>
+                        <li><a href="tecnologia.html">Tecnologia</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Recursos</h3>
+                    <ul>
+                        <li><a href="sustentabilidade.html">Sustentabilidade</a></li>
+                        <li><a href="aplicacao.html">Aplicação Prática</a></li>
+                        <li><a href="noticias.html">Notícias</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contato</h3>
+                    <ul>
+                        <li><i class="fa-brands fa-instagram"></i> @etecdepsalimsedeh</li>
+                        <li><i class="fas fa-phone"></i> (19) 3571-4898</li>
+                        <li><i class="fas fa-map-marker-alt"></i> São Paulo, Brasil</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 LexVerde. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
